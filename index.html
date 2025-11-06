@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meme Maker App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🖼️ Aplikasi Meme Maker 🖋️</h1>
+    </header>
+
+    <main>
+        <div id="meme-container">
+            <canvas id="meme-canvas"></canvas>
+            
+            <p id="placeholder-text">Klik "Upload Gambar" untuk memulai</p>
+        </div>
+
+        <div id="controls">
+            <input type="file" id="image-upload" accept="image/*" style="display: none;">
+            
+            <button id="upload-button">Upload Gambar</button>
+
+            <input type="text" id="top-text-input" placeholder="Teks Atas (Opsional)" disabled>
+            <input type="text" id="bottom-text-input" placeholder="Teks Bawah (Opsional)" disabled>
+
+            <button id="add-text-button" disabled>Tambahkan Teks</button>
+            
+            <button id="done-button" disabled>Selesai & Unduh Meme</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>Aplikasi Sederhana Meme Maker</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
